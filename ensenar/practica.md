@@ -6,15 +6,15 @@ Para un ejercicio, un juego, una pista o un corrector, y para cuando el alumno f
 
 Una lección tenía este objetivo: «Elegir el promedio y no la suma para comparar grupos de distinto tamaño». Sus celdas ya traían escrito `.sum()` en una y `.mean()` en la otra. El alumno corrió las dos, todo salió bien, y nunca eligió nada.
 
-Para que elija hacen falta dos cosas. Una pregunta que no nombre el método: «¿qué categoría hace las llamadas más pesadas?». Y datos donde los dos caminos **no coincidan**: «envíos» con 6 llamadas de 50 tokens y «pagos» con 2 de 120. La suma dice envíos (300 contra 240); el promedio, pagos (120 contra 50). Si los dos dan el mismo ganador, el ejercicio no distingue a quien entendió de quien adivinó.
+Para que elija hacen falta dos cosas. Una pregunta que diga con precisión qué se quiere saber, sin nombrar el método: «si mañana llega una llamada de cada categoría, ¿cuál esperas que gaste más tokens?». Y datos donde los dos caminos **no coincidan**: «envíos» con 6 llamadas de 50 tokens y «pagos» con 2 de 120. La suma dice envíos (300 contra 240); el promedio, pagos (120 contra 50). Si los dos dan el mismo ganador, el ejercicio no distingue a quien entendió de quien adivinó.
 
-De ahí sale la prueba de cualquier práctica: **intenta ganarla sin entender.** Copia el ejemplo cambiando un nombre. Elige la opción más larga. Aprieta todas. Lee el título, la pista o la celda anterior por si ya lo dicen. Si algo de eso funciona, se está midiendo otra cosa.
+De ahí sale la prueba de cualquier práctica: **intenta ganarla sin entender.** Copia el ejemplo cambiando un nombre. Elige la opción más larga. Aprieta todas. Mueve el control hasta que se ponga verde. Lee el título, la pista o la celda anterior por si ya lo dicen. Si algo de eso funciona, se está midiendo otra cosa.
 
 Si la celda todavía revela la decisión, es **práctica guiada**: la decisión se comprueba en otro lugar.
 
 ## El corrector y las pistas
 
-Prueba el corrector con tres respuestas: la esperada, **otra válida** (comillas simples, `sum()/len()` donde esperabas `.mean()`) y **un error plausible**, el de quien copió sin entender. Si rechaza una respuesta buena, enseña que programar es adivinar lo que quiere la máquina.
+Prueba el corrector con tres respuestas: la esperada, **otra válida** (comillas simples, otro camino al mismo número) y **un error plausible**, el de quien copió sin entender. Si rechaza una respuesta buena, enseña que programar es adivinar lo que quiere la máquina. Y si acepta dos como iguales, que lo sean con los datos de la tarea: en `[2, vacío, 4]`, `.mean()` da 3 y `.sum()/len()` da 2, porque dividen entre cosas distintas.
 
 Una pista apunta a la causa, no a la respuesta: «¿la tabla que agrupas todavía tiene las filas que querías quitar?», no «falta filtrar antes». Suben poco a poco y dejan reintentar sin perder lo hecho.
 

@@ -1,62 +1,60 @@
-# Hacerlo visible
+# Ver y experimentar
 
-Para cuando hay algo que el alumno no logra imaginar con palabras: cómo se construye un visual que enseñe y con qué piezas del portal.
+Para cuando hay algo que el alumno no logra imaginar con palabras: cómo se construye un visual o un experimento que enseñe, en cualquier materia, y con qué piezas del portal.
 
 ## Muerto y vivo
 
 **Un proceso.** Muerto: cuatro cajas con flechas, «Texto → Tokenizador → Modelo → Respuesta». Es un índice con forma de diagrama. Vivo: una frase concreta entra por la izquierda y en cada caja se ve **cómo quedó** al salir.
 
-**Algo que cambia.** Este código suma una lista:
+**Algo que cambia.** Un `for` que suma `[3, 5, 2]`. Muerto: el código, y debajo «total vale 10». Vivo: vuelta por vuelta, con el renglón que corre marcado y dos casillas, `x` y `total`, que cambian a la vista: 3 y 3; luego 5 y 8.
 
-```python
-total = 0
-for x in [3, 5, 2]:
-    total = total + x
-```
+**Una relación.** Cinco pedidos: 10, 10, 10, 10 y 90. Muerto: barras con una raya que dice «media = 26». Vivo: cinco puntos en una recta con dos marcas, media (26) y mediana (10). ¿Cuál se mueve si llevo el 90 hasta 200? La media salta a 48. La mediana no se entera.
 
-Muerto: el código, y debajo «total vale 10». Lo difícil, que `total` se va llenando, pasó a escondidas. Vivo: vuelta por vuelta, con el renglón que corre marcado y dos casillas, `x` y `total`, que cambian a la vista: 3 y 3; luego 5 y 8. Antes de la tercera se detiene: ¿cuánto va a valer `total`?
-
-**Una relación.** Cinco pedidos: 10, 10, 10, 10 y 90. Muerto: barras con una raya que dice «media = 26». Vivo: cinco puntos en una recta con dos marcas, media (26) y mediana (10), y una pregunta antes de tocar: si llevo el 90 hasta 200, ¿cuál marca se mueve? La media salta a 48. La mediana no se entera.
-
-En los tres, el vivo muestra **el dato y no su nombre**, y deja una pregunta abierta antes de contestar.
+En los tres, el vivo muestra **el dato y no su nombre**.
 
 ## Quieto, en movimiento o en sus manos
 
-Un dibujo quieto muestra un estado: dónde está cada cosa y a qué corresponde. Es lo más barato, se lee bien en celular y casi siempre alcanza.
+Un dibujo quieto muestra dónde está cada cosa y a qué corresponde. Es lo más barato y casi siempre alcanza. El movimiento muestra **el paso de un estado al siguiente**, y sirve si el alumno lo avanza a su ritmo. El video sirve para ver usarse una herramienta real, o para un mecanismo que gana con alguien que lo cuenta (`videos/LEEME.md`). El experimento contesta «¿y si…?»: vale cuando hay algo que averiguar.
 
-El movimiento hace una sola cosa que el dibujo no puede: mostrar **el paso de un estado al siguiente**, justo lo que un principiante no sabe imaginar en un ciclo o en una cuenta que se acumula. Explica cuando lo que se mueve es la idea y distrae cuando se mueve otra cosa. Y sirve si el alumno lo avanza a su paso; a ritmo fijo, la mitad se queda atrás.
+Y nada, cuando una frase lo dice.
 
-El video es movimiento con voz y ritmo ajeno: vale para ver usarse una herramienta real antes de tocarla, o un mecanismo que gana con alguien que lo cuenta (`videos/LEEME.md`).
+## Diseñar un experimento
 
-El simulador pone el cambio en sus manos. Vale cuando hay algo que averiguar; sin esa pregunta, se recorre a clics y no deja nada.
+**Empieza por lo que tendría que descubrir,** escrito como una frase que él pudiera decir al terminar: «me pasé del fondo y aun así mejoré». Si no puedes escribirla, todavía no hay experimento; hay un juguete con controles.
 
-Y nada, cuando una frase lo dice. No decide cuántas piezas lleva la pantalla: decide si, sin el visual, el alumno tendría que imaginar algo que todavía no puede.
+**Separa tres cosas.** Lo que él mueve, lo que responde y lo que se queda quieto. Que se note cuál es la causa. Las consecuencias que necesita comparar cambian juntas: al mover un precio de venta, esconder el margen «para no distraer» esconde la lección. Las que no necesita, no aparecen; un tablero con veinte indicadores tampoco enseña. Y lo que no se mueve también dice algo: la mediana que no se entera, los minutos que no cambian el tope.
 
-## Cómo se arma
+**Deja que se equivoque ahí.** El rango del control incluye la zona donde la intuición falla: la tasa que se escapa, la muestra demasiado chica, la fecha que rompe el filtro. Un simulador que solo muestra casos buenos confirma lo que ya creía.
 
-**Primero, lo conocido:** su tabla, su renglón de código. Lo nuevo aparece encima.
+**Dale con qué comparar.** Casi nada se entiende desde un solo estado. Guarda el intento anterior como huella, permite fijar uno y mover otro, o arranca los dos desde el mismo lugar. Si lo difícil es cómo se combinan dos causas, que pueda mover las dos.
 
-**Una cosa cambia a la vez,** queda marcada, y lo demás se apaga. La etiqueta va pegada a lo que nombra, no en una leyenda.
+**Que el dato no cambie de identidad.** Cuando conviven la tabla, la gráfica, la fórmula y el código, son cuatro vistas de lo mismo: los mismos números, el mismo nombre y el mismo color. La fórmula se enseña también con sus valores puestos, para que se vea qué número entró en cada letra. Se redondea al mostrar, no al calcular.
 
-**Por partes.** Primero A → B; cuando se entiende, se suma C. El diagrama completo es el final.
+**Di quién calculó.** Lo que dibuja la página es un cálculo de la página. «Python dice» se reserva para lo que Python corrió: si el alumno cambió el código y no lo ha ejecutado, el resultado de antes se ve como de antes; si truena, no se borra lo último que funcionó.
 
-**La pausa.** Justo antes del paso que importa, se detiene y pregunta. Sin ninguna, es una película.
+**Después, recógelo.** El experimento deja al alumno con algo visto y sin explicar. El párrafo que sigue parte de eso que acaba de ver, con sus números, y dice por qué. Sin ese párrafo hubo una experiencia; con él, una lección. Y lo que necesita más adelante no puede vivir solo dentro del simulador: quien lo salte tiene que poder seguir.
 
-**Un concepto, un color,** el mismo en el texto, el dibujo y el código (`src/components/colores-concepto.ts`: azul, morado y naranja, con `<Termino>`). Verde y rojo son solo acierto y error, y el color nunca va solo.
+## Que se pueda usar
 
-**La retirada.** El visual es andamio. Su último cuadro conecta con lo que queda cuando ya no esté: el renglón de código o la fórmula, con los mismos nombres y colores. Una analogía dice además **dónde deja de servir**; si no, el alumno se lleva también lo que era falso.
+En celular, el control y lo que cambia se ven a la vez, sin subir y bajar. Funciona con teclado, dice su estado en texto (no solo con la gráfica), se puede reiniciar y respeta a quien pidió menos movimiento. Si dos curvas se confunden en una pantalla chica, se amplía la zona o se escribe la diferencia. Un cambio de escala se avisa: si el eje se acomoda solo, el alumno cree que nada se movió.
+
+## Cómo se dibuja
+
+Primero lo conocido (su tabla, su renglón) y encima lo nuevo. La etiqueta va pegada a lo que nombra. Lo que no interviene en esta decisión se atenúa. Un concepto, un color en el texto, el dibujo y el código (`src/components/colores-concepto.ts`: azul, morado y naranja, con `<Termino>`); verde y rojo son solo acierto y error, y el color nunca va solo.
+
+Detenerse a preguntar ayuda cuando el alumno ya tiene razones para anticipar lo que sigue; interrumpe cuando lo que importa es ver el recorrido completo.
+
+El visual es andamio. Al final conecta con lo que queda cuando ya no esté: el renglón de código, la fórmula, la decisión. Una analogía dice además **dónde deja de servir**.
 
 ## Cómo saber que enseñó
 
-Pregunta algo que el visual **no traía escrito**. Después del `for`: ¿y con `[3, 5, 2, 4]`? Después de los puntos: ¿y si el que cambia es uno de los 10? Si solo repite lo que vio, miró. Si contesta el caso nuevo, se llevó el mecanismo.
+Pregunta algo que el visual **no traía escrito**. ¿Y si el que cambia es uno de los 10? ¿Y con otros datos? Si solo repite lo que vio, miró. Si contesta el caso nuevo, se llevó el mecanismo.
 
-## Qué lo arruina
-
-La respuesta a la vista antes de la pregunta, en el dibujo, un rótulo o el video (lo que contesta va en `<AlResponder>`). Cifras inventadas que parecen medidas. Que solo funcione con movimiento, con color o en pantalla grande. Y que sea bonito: si al quitarlo el alumno entiende igual, sobraba.
+Lo arruinan la respuesta a la vista antes de la pregunta (va en `<AlResponder>`), las cifras inventadas que parecen medidas, ganar moviendo el control hasta que algo se ponga verde, y que sea bonito y ya.
 
 ## Con qué, en el portal
 
-Ya decidido qué necesita ver, busca antes de crear (`docs/componentes.md`: solo la entrada del que uses).
+Ya decidido qué necesita ver o mover, busca antes de crear (`docs/componentes.md`: solo la entrada del que uses, y confirma ahí lo que de verdad hace).
 
 | El alumno no logra imaginar… | Pieza |
 |---|---|
@@ -66,6 +64,6 @@ Ya decidido qué necesita ver, busca antes de crear (`docs/componentes.md`: solo
 | qué se mueve cuando cambia una causa | `<CausaEfecto>`, con cifras medidas |
 | qué pasa al mover un valor poco a poco | `<PerillaConDibujo>`, `<RayaDelUmbral>`, `<PerillaDeMetricas>` |
 | qué va a salir (y cree saberlo) | `<PredicePrimero>`, `<SubeOBaja>` |
-| qué hace este código al correr | `<CodigoPython>` |
+| qué hace este código al correr | `<CodigoPython>`, `<ConsultaSQL>` |
 
-Si ninguna sirve, se extiende una. Una nueva se registra en `componentes-mdx.ts` (y en `COMPONENTES_INTERACTIVOS` si cuenta como práctica) y en `docs/componentes.md`.
+Si ninguna contesta la pregunta, no recortes la idea para que quepa: **diseña la pieza que falta.** Descríbela para que alguien la programe sin preguntarte: qué descubre el alumno, qué mueve y con qué rango, qué cambia, qué queda fijo, cómo se ve al abrir, cómo compara, qué texto exacto lee en cada estado y con qué números se comprueba. Una pieza nueva se registra en `componentes-mdx.ts` (y en `COMPONENTES_INTERACTIVOS` si cuenta como práctica) y en `docs/componentes.md`.

@@ -8,61 +8,83 @@ Criterio pedagógico para que Claude Code escriba y revise lecciones de [Bootcam
 
 | Archivo | Palabras | Cuándo lo lee el agente |
 |---|---|---|
-| [`ensenar/SKILL.md`](ensenar/SKILL.md) | 1,900 | Siempre que escribe o revisa una lección |
-| [`ensenar/visual.md`](ensenar/visual.md) | 840 | Cuando algo necesita verse |
-| [`ensenar/practica.md`](ensenar/practica.md) | 600 | En ejercicios, juegos, pistas y correctores, o cuando el alumno olvidó algo |
-| [`ensenar/rigor.md`](ensenar/rigor.md) | 430 | Con definiciones formales, fórmulas, demostraciones o estadística |
-| [`ensenar/ejemplos.md`](ensenar/ejemplos.md) | 2,960 | Consulta puntual: siete explicaciones escritas por ChatGPT |
+| [`ensenar/SKILL.md`](ensenar/SKILL.md) | 1,400 | Siempre que escribe o revisa una lección |
+| [`ensenar/visual.md`](ensenar/visual.md) | 1,150 | Dibujos, animaciones y experimentos interactivos |
+| [`ensenar/rigor.md`](ensenar/rigor.md) | 830 | Definiciones, fórmulas, demostraciones, estadística |
+| [`ensenar/practica.md`](ensenar/practica.md) | 660 | Ejercicios, juegos, pistas y correctores, o cuando el alumno olvidó algo |
+| [`ensenar/ejemplos.md`](ensenar/ejemplos.md) | 3,040 | Consulta de un caso, solo si se atora |
 
 En el proyecto viven en `.claude/skills/ensenar/`. Esta copia es igual, salvo que el nombre del dueño se cambió por «el dueño del curso».
 
 ## Cómo se usa
 
-1. Un **escritor** (un agente de Claude) recibe un encargo de una página: quién es el alumno, qué sabe ya, qué hará después con esto y qué debe poder hacer. Lleva `SKILL.md` cargada y abre los otros archivos cuando los necesita.
-2. Un **lector** independiente recibe solo las capturas que ve el alumno y, al terminar, un problema nuevo. No conoce la skill, el encargo ni las respuestas.
+1. Un **escritor** (un agente de Claude) recibe un encargo de una página: quién es el alumno, qué sabe ya, qué hará después con esto, qué debe poder hacer y qué falló antes. Lleva `SKILL.md` cargada, y sus instrucciones le piden abrir los otros archivos **antes de decidir** la lección.
+2. Si hace falta una pieza interactiva que no existe, el escritor la describe (qué descubre el alumno, qué mueve, qué cambia, qué queda fijo, qué lee en cada estado, con qué números se comprueba) y otro agente la programa.
 3. La sesión principal corre las celdas, las cuentas y las pruebas de pantalla.
-4. El escritor corrige con lo que encontró el lector.
+4. Un **lector** independiente recibe solo las capturas que ve el alumno y, al terminar, un problema nuevo. No conoce la skill, el encargo ni las respuestas.
+5. El escritor corrige con lo que encontró el lector.
 
-**Lo que no vive en la skill, a propósito.** Lo estricto (exactitud, seguridad, accesibilidad, nada se usa sin haberse enseñado, 220 palabras de prosa por pantalla como máximo) está en las reglas del proyecto y en un validador automático. Lo propio de cada curso (con personajes o directo, cuánta demostración) está en el encargo. La skill trae solo criterio.
+**Lo que no vive en la skill, a propósito.** Lo estricto (exactitud, seguridad, accesibilidad, nada se usa sin haberse enseñado, 220 palabras de prosa por pantalla como máximo) está en las reglas del proyecto y en un validador automático. Lo propio de cada curso (con personajes o directo, cuánta demostración) está en el encargo.
 
 ## Cómo llegó hasta aquí
 
-**1. El problema.** Las lecciones eran correctas y se parecían todas. Cada corrección se volvía una regla, las reglas se contradecían y los agentes escribían para cumplirlas. Una persona que recorrió dos módulos se perdió en pantallas llenas de actividades.
+**1. El problema.** Las lecciones eran correctas y se parecían todas. Cada corrección se volvía una regla, las reglas se contradecían y los agentes escribían para cumplirlas.
 
-**2. Criterio en lugar de casillas.** Se quitaron cuotas y plantillas. La idea central pasó a ser: *¿qué cree hoy el alumno sobre esto, y dónde falla esa creencia a la vista?* Los consejos se escribieron con el caso donde seguirlos a la letra hace daño.
+**2. Criterio en lugar de casillas.** Se quitaron cuotas y plantillas. Los consejos se escribieron con el caso donde seguirlos a la letra hace daño.
 
-**3. Una sola skill.** Absorbió otra que había sobre lo visual y la rehízo: ya no elige el componente según el tipo de tema, sino según lo que el alumno no logra imaginar. Se sumaron práctica, olvido y rigor.
+**3. Explicar bien.** La skill decía cómo sorprender y casi no decía cómo explicar. De la primera guía de ChatGPT salió la sección «La explicación es el centro».
 
-**4. Primera prueba: «Datos dentro de datos»** (Python, diccionarios anidados). Mejoraron la práctica, el trabajo con errores y el reto final. La teoría no: la primera pantalla pedía una respuesta antes de presentar bien los datos, y después contestaba con un lema, «Python solo busca en lo que tienes en la mano».
+**4. Experimentar (26 de diciembre de 2026, esta versión).** ChatGPT auditó este repositorio. Esto se hizo con cada punto:
 
-**5. La guía de ChatGPT.** El dueño del curso la sintió mucho más cercana a un buen profesor. Al comparar, el defecto estaba en la skill: decía cómo sorprender y casi no decía cómo explicar. De ahí salió la sección «La explicación es el centro, no el relleno entre ejercicios», que reemplazó a otra, y el cierre actual.
+| Propuesta de ChatGPT | Qué se hizo |
+|---|---|
+| Pedir una predicción solo si el alumno puede defenderla | Adoptada |
+| Explicar la conexión entre dos frases cortas | Adoptada, con un ejemplo |
+| Localizar la transición que el alumno no podría reconstruir | Adoptada: «El renglón que no podría escribir solo» |
+| Separar lo demostrado, lo aproximado y lo que se elige | Adoptada |
+| Cambiar «una cosa cambia a la vez» por causa y consecuencias | Adoptada |
+| Que gráfica, fórmula, datos y código sean lo mismo, y decir quién calculó | Adoptada |
+| Pensar en qué necesita quien vuelve mañana | Adoptada |
+| `sum()/len()` no siempre es `mean()` | Adoptada, con el caso que las separa |
+| Corregir «copió el 5» y el ejemplo del *present perfect* | El primero se corrigió y se quedó; el segundo salió |
+| Pasar la probabilidad a `rigor.md` | Adoptada |
+| Reemplazar `SKILL.md` por la versión breve | **No.** Sin casos concretos se quedaba en consejos generales, justo lo que la auditoría critica |
+| Reconocer una lista con `type()` | **Cambiada:** a una lista se le pide una posición, no una clave. No hace falta otra función |
 
-**6. Segunda prueba: la misma lección y una de matemáticas** que no estaba en los ejemplos.
+Dos cosas que no venían en la auditoría:
 
-- **Datos dentro de datos.** Toda la lección sale ahora de una pregunta, «¿de cuál?». Si la respuesta trae el nombre del cliente y el de la etiqueta, ¿cuál debería dar Python? La misma duda explica después las listas, el `for` y el `if`.
-- **Descenso de gradiente.** Antes decía que la derivada «viene escrita; no hace falta saber de dónde sale». Ahora se deduce con dos datos y álgebra de secundaria: al empujar el coeficiente un poco, el cambio en el error tiene dos partes. Una da la dirección; la otra pone tope al tamaño del paso.
+- **Los recursos sí llegaban al escritor.** Se revisó el registro de los dos escritores anteriores: habían abierto `visual.md` antes de escribir, y el de matemáticas también `rigor.md`. El hueco estaba en el contenido, que casi no decía cómo diseñar un experimento, y en que el encargo no los animaba a pedir piezas nuevas. Los dos escritores de esta versión abrieron `visual.md`, `rigor.md` y `practica.md` antes de su primera línea.
+- **«Explicar, mostrar, dejar que experimente»** es ahora una sección de `SKILL.md`, para cualquier materia. Decide según lo que el alumno no puede hacer todavía en su cabeza, no según el tema.
+
+## Las dos pruebas de esta versión
+
+**Descenso de gradiente** (12 pantallas). El alumno mueve el coeficiente antes de ver una fórmula, dibuja la curva con sus propios puntos y encuentra que 2 y 10 dan el mismo error. Ese empate es después la demostración: el mejor paso está a la mitad. Una lupa le enseña el límite. Luego suelta dos bolitas, busca una tasa que llegue de un salto y otra que nunca mejore, y corre en Python la que eligió. Al final arregla un programa que empeora aunque su tasa esté bien.
+
+**El valor p** (11 pantallas), en un curso con personajes y para alumnos sin matemáticas. No está en `ejemplos.md`. El alumno vuelve a sortear los grupos con sus manos y ve cuántas veces «gana» uno sin que haya ningún cambio. El nombre «valor p» llega después de haberlo calculado.
 
 ## Qué sabemos y qué no
 
-**Comprobado:** las cuentas, los ejercicios y las pantallas de esas dos lecciones, en escritorio y celular.
+**Comprobado:** las cuentas, los ejercicios, el recorrido completo y la accesibilidad de las dos lecciones, en escritorio y celular. Lo que imprime Python coincide con lo que dibuja la página.
 
-**Indicios, no pruebas:** los lectores son modelos de IA. Con la lección de gradiente, el lector no pudo seguir el álgebra a partir de la pantalla 6. Se le dieron números antes que letras y en una segunda lectura, ya sin ser a ciegas, pudo rehacer cada renglón. En las dos lecciones resolvió problemas nuevos.
+**Indicios, no pruebas.** Un lector de IA por lección, que no conocía el objetivo:
+
+- Los dos contestaron bien cinco problemas nuevos. En gradiente, uno llegó al mejor paso repitiendo el álgebra «y no la fórmula». En valor p, otro describió cómo hacer la prueba con papelitos, sin computadora.
+- Los dos dijeron que el experimento central les hizo falta para entender.
+- Los dos encontraron fallas. En gradiente, una pantalla con siete símbolos seguidos donde habría abandonado: se partió, y ahora resuelve otro caso con números antes de ver letras. En valor p, nunca se practicaba un valor p bajo: se agregó un caso.
+- A los dos se les hizo algo larga.
 
 **Sin comprobar:**
-- Ningún principiante real ha recorrido estas versiones.
-- No sabemos si el escritor abre los archivos de al lado cuando le tocan, o si le basta con `SKILL.md`.
-- Son dos lecciones. No sabemos si el criterio aguanta un curso completo, ni otro tipo de materia, como inglés hablado.
+- Ningún principiante real ha recorrido estas versiones, y nadie ha releído los arreglos hechos después de esas lecturas.
+- Son pocas lecciones. No sabemos si el criterio aguanta un curso completo, ni una materia como inglés hablado.
+- Cada experimento nuevo cuesta programarlo y probarlo. No sabemos cuántas lecciones lo valen.
 
 ## Dónde sospechamos que falla
 
-Son dudas nuestras. Puedes confirmarlas, descartarlas o encontrar otras más importantes.
-
-1. **No dice nada del cansancio ni de cuánto dura una lección.** Con la sección nueva, una pasó de 7 a 10 pantallas y la otra de 8 a 13. A los dos lectores se les hicieron largas.
-2. **Puede quedar tensión entre dos partes de `SKILL.md`.** «Correcta no es lo mismo que viva» empuja a que el alumno apueste pronto; «La explicación es el centro» pide preparar el terreno antes. ¿Se lee como un solo criterio o como dos que compiten?
-3. **La sección de la explicación se apoya mucho en un solo caso,** el de los diccionarios. Puede enseñar esa lección y no el principio.
-4. **`SKILL.md` creció de unas 1,150 a unas 1,900 palabras.** Seguro hay algo que ya no trabaja.
-5. **El ejemplo de probabilidad de `SKILL.md` y parte de `rigor.md`** quizá deberían vivir juntos.
-6. **`ejemplos.md` puede volverse molde,** aunque diga que no lo es.
+1. **Puede empujar a pedir una pieza nueva cuando una existente bastaba.** Las dos pruebas pidieron una.
+2. **La duración.** La skill explica qué cansa, y aun así las dos lecciones quedaron largas.
+3. **La carga de símbolos.** El escritor leyó `rigor.md` y puso siete símbolos seguidos en una pantalla. O la skill no lo dice bastante claro, o no hay forma de decirlo sin volverlo una cuota.
+4. **Hay pocos ejemplos fuera de Python y datos.** Quien escriba inglés quizá la sienta ajena.
+5. **`ejemplos.md` es el archivo más largo y el menos usado.** Ninguno de los dos escritores de esta versión lo abrió.
 
 ## Qué te pedimos
 

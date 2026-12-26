@@ -1,7 +1,16 @@
-<!-- De la guía de ChatGPT que el dueño del curso aprobó el 25-dic-2026. Consulta puntual: no son plantillas ni secuencias. -->
+<!-- De la guía que el dueño del curso aprobó el 25-dic-2026. Consulta puntual: no son plantillas ni secuencias. -->
 # Ejemplos de enseñanza
 
-Los apartados dirigidos al alumno muestran voces y estrategias posibles. Las notas al escritor quedan fuera del portal. No conviertas los títulos, preguntas, tablas ni secuencias de estos ejemplos en requisitos.
+Ten primero tu propia idea; ven aquí si te atoras y lee solo el caso que se parezca a tu dificultad. Las notas para el escritor no van en la lección, y ninguna forma de estas es requisito.
+
+| Si la dificultad es… | Caso |
+|---|---|
+| pasar de una estructura conocida a una nueva | 1 y 2 |
+| entre qué se divide | 3 |
+| justificar una fórmula | 4 |
+| una métrica que engaña | 5 |
+| qué pasa cuando algo falla | 6 |
+| una habilidad que se demuestra hablando | 7 |
 
 ## 1 · AI Engineering 2.3 · Datos dentro de datos
 
@@ -116,7 +125,7 @@ respuesta = {
 
 Tal vez quieras escribir `respuesta["etiquetas"]["nombre"]`. Antes de continuar, mira qué obtienes con `respuesta["etiquetas"]`.
 
-El primer símbolo del resultado es `[`. Tienes una **lista** con dos diccionarios. Los dos contienen una clave llamada `"nombre"`. ¿De cuál quieres obtenerla?
+Recibes una **lista** con dos diccionarios, y a una lista no se le pide una clave: se le pide una posición. Además, los dos diccionarios tienen una clave llamada `"nombre"`. ¿De cuál quieres obtenerla?
 
 Si te interesa la primera etiqueta, elige la posición `0`. Ahora sí tendrás un diccionario al que puedes pedirle su nombre.
 
