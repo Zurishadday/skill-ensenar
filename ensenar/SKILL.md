@@ -28,7 +28,7 @@ Pedirle que prediga sirve cuando puede defender lo que dice. Si solo podría adi
 
 ## La explicación es el centro
 
-Antes de escribir, di en una frase **de qué pregunta a qué conclusión** vas, y qué paso de ese camino el alumno no podría encontrar solo. «De "son n distancias, ¿por qué no las promedio?" a "entre n − 1 queda bien en promedio, y tenía que ser 1 menos y no otro número"» ya dice qué hay que construir; «que entienda la desviación» no. Si no te sale la frase, todavía no sabes qué estás enseñando. A ese paso le toca lo mejor de tu trabajo; el resto puede ir rápido.
+Antes de escribir, di en una frase **de qué pregunta a qué conclusión** vas, y qué paso de ese camino el alumno no podría encontrar solo. «De "calculé n desviaciones cuadráticas respecto de la media de esta misma muestra, ¿por qué divido su suma entre n − 1 para estimar sin sesgo la varianza poblacional?" a "porque, con datos independientes de una misma distribución, medir desde esa media deja la suma corta, en promedio, justo por una varianza"» ya dice qué hay que construir; «que entienda la desviación» no. Si no te sale la frase, todavía no sabes qué estás enseñando. A ese paso le toca lo mejor de tu trabajo; el resto puede ir rápido.
 
 Una pregunta abre. Lo que contesta es un razonamiento que el alumno pueda seguir y, mañana, volver a hacer sin ti.
 
@@ -83,7 +83,9 @@ Si la misma vuelve, no la repitas más fuerte. Sigue el rastro (qué se observó
 
 ## Antes de darlo por bueno
 
-Imagina que mañana olvidó la línea de código o la fórmula. ¿Qué parte de lo que hiciste le permitiría reconstruirla, saber cuándo usarla o notar que un resultado es absurdo? Protege esa parte de quien quiera acortar. Si no existe, el trabajo está ahí, no en agregar otro ejercicio.
+Si mañana olvida la fórmula o la línea de código, ¿qué le permite reconstruirla y saber cuándo usarla? Protege esa parte. Si no existe, el trabajo está ahí, no en agregar otro ejercicio.
+
+Después lee la pantalla como alguien que acaba de llegar. Aunque haya acertado, ¿tuvo que retener una cifra lejana, adivinar a qué se refería una frase o separar varias operaciones en su cabeza? Si encuentras ese esfuerzo evitable, corrige el punto concreto y comprueba que todavía pueda explicar el porqué.
 
 ## Los archivos de al lado
 

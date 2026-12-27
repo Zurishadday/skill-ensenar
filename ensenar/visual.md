@@ -40,7 +40,7 @@ En celular, el control y lo que cambia se ven a la vez, sin subir y bajar. Funci
 
 ## La pantalla completa, tres veces
 
-Mírala **al llegar, al usarla y al terminar**, a lo ancho de un celular. Al llegar, el texto, el valor con el que abre el control, la gráfica, la tabla y el código cuentan el mismo caso. Al usarla, se ve qué cambió sin perder la instrucción. Al terminar, lo que aparece explica lo que él acaba de ver, y reiniciar regresa al caso del que habla el texto. La pregunta queda junto a los datos que necesita: si hay que deslizar para contestarla, se mueve una de las dos.
+Mírala **al llegar, al usarla y al terminar**, a lo ancho de un celular. Al llegar, el texto, el valor con el que abre el control, la gráfica, la tabla y el código cuentan el mismo caso. Al usarla, se ve qué cambió sin perder la instrucción. Al terminar, lo que aparece explica lo que él acaba de ver, y reiniciar regresa al caso del que habla el texto. La pregunta queda junto a los datos que necesita: si al deslizar se pierde un dato necesario, acércalo o recupéralo junto a la pregunta, sin achicar la letra ni borrar lo que el alumno llevaba. En una consulta larga, deslizar es natural.
 
 El espacio, un subtítulo, una tabla o una cuenta aparte sirven para que se distinga qué mirar ahora. Si ya se distingue, sobran.
 

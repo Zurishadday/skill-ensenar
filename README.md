@@ -8,12 +8,14 @@ Criterio pedagógico para que Claude Code escriba y revise lecciones de [Bootcam
 
 | Archivo | Palabras | Cuándo lo lee el agente |
 |---|---|---|
-| [`ensenar/SKILL.md`](ensenar/SKILL.md) | 1,440 | Siempre que escribe o revisa una lección |
-| [`ensenar/visual.md`](ensenar/visual.md) | 1,150 | Dibujos, animaciones y experimentos interactivos |
-| [`ensenar/rigor.md`](ensenar/rigor.md) | 860 | Definiciones, fórmulas, demostraciones, estadística |
-| [`ensenar/practica.md`](ensenar/practica.md) | 660 | Ejercicios, juegos, pistas y correctores, o cuando el alumno olvidó algo |
+| [`ensenar/SKILL.md`](ensenar/SKILL.md) | 1,830 | Siempre que escribe o revisa una lección |
+| [`ensenar/visual.md`](ensenar/visual.md) | 1,320 | Dibujos, animaciones y experimentos interactivos |
+| [`ensenar/rigor.md`](ensenar/rigor.md) | 1,010 | Definiciones, fórmulas, demostraciones, estadística |
+| [`ensenar/practica.md`](ensenar/practica.md) | 790 | Ejercicios, juegos, pistas y correctores, o cuando el alumno olvidó algo |
 
 En el proyecto viven en `.claude/skills/ensenar/`. Esta copia es igual, salvo que el nombre del dueño se cambió por «el dueño del curso».
+
+**Esto es un espejo para revisar, no algo que se instale y funcione solo.** Fuera de este repositorio viven las definiciones del escritor, el lector y los revisores; la receta que dice cuándo corre cada uno; el freno que avisa si un texto cambió y nadie lo leyó; el flujo que revisa módulos completos; el validador, y los componentes que nombra la skill (`<AlResponder>`, `<CazaElError>`, `<ParaProfundizar>`). Quien copie solo esta carpeta se lleva el criterio, no la revisión automática.
 
 ## Cómo se usa
 
@@ -33,7 +35,7 @@ En el proyecto viven en `.claude/skills/ensenar/`. Esta copia es igual, salvo qu
 
 **3. Explicar bien.** La skill decía cómo sorprender y casi no decía cómo explicar. De la primera guía de ChatGPT salió la sección «La explicación es el centro».
 
-**4. Experimentar (26 de diciembre de 2026, esta versión).** ChatGPT auditó este repositorio. Esto se hizo con cada punto:
+**4. Experimentar (26 de diciembre de 2026, versión 3).** ChatGPT auditó este repositorio. Esto se hizo con cada punto:
 
 | Propuesta de ChatGPT | Qué se hizo |
 |---|---|
@@ -55,9 +57,19 @@ Dos cosas que no venían en la auditoría:
 - **Los recursos sí llegaban al escritor.** Se revisó el registro de los dos escritores anteriores: habían abierto `visual.md` antes de escribir, y el de matemáticas también `rigor.md`. El hueco estaba en el contenido, que casi no decía cómo diseñar un experimento, y en que el encargo no los animaba a pedir piezas nuevas. Los dos escritores de esta versión abrieron `visual.md`, `rigor.md` y `practica.md` antes de su primera línea.
 - **«Explicar, mostrar, dejar que experimente»** es ahora una sección de `SKILL.md`, para cualquier materia. Decide según lo que el alumno no puede hacer todavía en su cabeza, no según el tema.
 
-## Las dos pruebas de esta versión
+## Qué cambió después
 
-**Descenso de gradiente** (12 pantallas). El alumno mueve el coeficiente antes de ver una fórmula, dibuja la curva con sus propios puntos y encuentra que 2 y 10 dan el mismo error. Ese empate es después la demostración: el mejor paso está a la mitad. Una lupa le enseña el límite. Luego suelta dos bolitas, busca una tasa que llegue de un salto y otra que nunca mejore, y corre en Python la que eligió. Al final arregla un programa que empeora aunque su tasa esté bien.
+**Versión 4 (26 de diciembre).** Correcto no es lo mismo que fácil de seguir; la pantalla se mira completa tres veces; la ayuda va junto a la duda; fallar varias veces en lo mismo pide otro camino con datos nuevos.
+
+**Versión 5 (26 de diciembre, la de estos archivos).** Entender y poder seguir el texto son dos juicios aparte. Una pregunta se queda cerca de los datos que usa, sin achicar una consulta larga. Antes de llamar error a una cifra, se comprueba que se compara la misma cantidad. El ejemplo de n − 1 dice qué se estima y con qué supuestos. Fuera de este repositorio, el freno ahora cuenta solo los pasos que el lector recibió completos.
+
+**Dónde está instalada.** La versión 5 vive en un borrador local. Ningún curso publicado la usa todavía, y sigue sin comprobarse que se active sola en una conversación nueva.
+
+## Las dos pruebas de la versión 3
+
+Los números de esta sección son históricos: describen las lecciones como estaban entonces. La de gradiente tenía 12 pantallas; la versión que se entregó después tiene 16.
+
+**Descenso de gradiente** (12 pantallas entonces). El alumno mueve el coeficiente antes de ver una fórmula, dibuja la curva con sus propios puntos y encuentra que 2 y 10 dan el mismo error. Ese empate es después la demostración: el mejor paso está a la mitad. Una lupa le enseña el límite. Luego suelta dos bolitas, busca una tasa que llegue de un salto y otra que nunca mejore, y corre en Python la que eligió. Al final arregla un programa que empeora aunque su tasa esté bien.
 
 **El valor p** (11 pantallas), en un curso con personajes y para alumnos sin matemáticas. El alumno vuelve a sortear los grupos con sus manos y ve cuántas veces «gana» uno sin que haya ningún cambio. El nombre «valor p» llega después de haberlo calculado.
 

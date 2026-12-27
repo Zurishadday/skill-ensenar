@@ -20,7 +20,7 @@ Un caso: el punto más bajo de x² − 6x. «Se escribe como (x − 3)² − 9; 
 
 **La definición.** Precisa, aunque llegue después de la intuición. «Más o menos el centro» sirve para entrar; para salir hace falta saber cuál centro.
 
-**Cada símbolo, con su significado y no solo con su nombre.** Un número del ejemplo, su unidad, su índice. Leer la notación en voz alta ayuda la primera vez, y no basta: se puede recitar un intervalo de confianza completo sin saber qué cambiaría al tomar otra muestra.
+**Cada símbolo, con su significado y no solo con su nombre.** Un número del ejemplo, su unidad, su índice. Y antes de decir que una cifra está mal, comprueba que estás comparando la misma cantidad, transformación y unidad: dos medidas pueden ordenar igual los casos y devolver números distintos. Leer la notación en voz alta ayuda la primera vez, y no basta: se puede recitar un intervalo de confianza completo sin saber qué cambiaría al tomar otra muestra.
 
 **Qué tipo de afirmación es.** Una definición, una igualdad que vale siempre, una aproximación, algo que se observó en unos datos y una **decisión** de quien diseñó el método se ven iguales en el papel. En el descenso de gradiente, hacia dónde bajar se demuestra; con qué tasa, se elige. Se dice cuál es cuál.
 
