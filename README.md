@@ -63,7 +63,9 @@ Dos cosas que no venían en la auditoría:
 
 **Versión 5 (26 de diciembre, la de estos archivos).** Entender y poder seguir el texto son dos juicios aparte. Una pregunta se queda cerca de los datos que usa, sin achicar una consulta larga. Antes de llamar error a una cifra, se comprueba que se compara la misma cantidad. El ejemplo de n − 1 dice qué se estima y con qué supuestos. Fuera de este repositorio, el freno ahora cuenta solo los pasos que el lector recibió completos.
 
-**Dónde está instalada.** La versión 5 vive en un borrador local. Ningún curso publicado la usa todavía, y sigue sin comprobarse que se active sola en una conversación nueva.
+**Dónde está instalada.** La versión 5 vive en un borrador local. Ningún curso publicado la usa todavía.
+
+**Qué se probó de la versión 5.** Cuatro conversaciones nuevas recibieron solo un pedido normal («Mejora el paso 10 de la lección 8.3», «Crea una lección para principiantes…»). Las cuatro cargaron la skill y pidieron una lectura independiente por su cuenta. En una, el freno detuvo una respuesta que cambió después de la última revisión. **No se comprobó** que sepa dejar igual un paso que ya está bien: en las tres mejoras cambió algo, con motivo. Ninguna persona principiante ha recorrido estas versiones.
 
 ## Las dos pruebas de la versión 3
 
