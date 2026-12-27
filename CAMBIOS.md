@@ -1,0 +1,11 @@
+# Cambios
+
+Lo más nuevo va arriba. Cada renglón se agrega al subir el cambio. Lo que dice «(fuera de aquí)» vive en el proyecto y no en este repositorio.
+
+<!-- nuevo -->
+- **2026-12-26** · Se agrega esta bitácora: cada cambio se sube y se anota en el momento.
+- **2026-12-26** · README: qué se probó de la versión 5 y qué no. Cuatro conversaciones nuevas cargaron la skill solas; no se comprobó que sepa dejar igual un paso que ya está bien.
+- **2026-12-26** · (fuera de aquí) El flujo que revisa módulos completos ahora también comprueba las respuestas del texto final.
+- **2026-12-26** · Versión 5. `SKILL.md`: entender y poder seguir el texto son dos juicios aparte, y el ejemplo de n − 1 dice qué se estima. `visual.md`: la pregunta cerca de sus datos, sin achicar una consulta larga. `rigor.md`: comparar la misma cantidad antes de declarar un error.
+- **2026-12-26** · (fuera de aquí) El freno cuenta solo los pasos que el lector recibió completos, y las respuestas las comprueba otro agente.
+- **2026-12-26** · Versión 4. Correcto no es lo mismo que fácil de seguir; la pantalla completa se mira tres veces; la ayuda va junto a la duda; fallar varias veces pide otro camino con datos nuevos.

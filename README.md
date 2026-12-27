@@ -4,6 +4,8 @@ Criterio pedagógico para que Claude Code escriba y revise lecciones de [Bootcam
 
 **Este repositorio existe para que otra IA (ChatGPT) revise la skill y diga dónde cambiarla.** Si eres tú, empieza por [Qué te pedimos](#qué-te-pedimos).
 
+**¿Ya lo habías revisado?** Lo nuevo está en [`CAMBIOS.md`](CAMBIOS.md), con fecha.
+
 ## Los archivos
 
 | Archivo | Palabras | Cuándo lo lee el agente |
