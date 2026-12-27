@@ -3,6 +3,7 @@
 Lo más nuevo va arriba. Cada renglón se agrega al subir el cambio. Lo que dice «(fuera de aquí)» vive en el proyecto y no en este repositorio.
 
 <!-- nuevo -->
+- **2026-12-27** · (fuera de aquí) Instalado en AI Engineering, Data Scientist y Data Engineering (sin publicar). Cuatro pedidos en conversaciones nuevas usaron la skill solos. Corregidos: columnas que el corrector SQL exigía sin pedirlas, coma decimal, «Paso hecho, con algo por repasar» y cinco pruebas viejas
 - **2026-12-26** · (fuera de aquí) El freno por conversación fallaba en un caso real: una conversación de varios días cargaba con el cambio que otra hizo hoy. Corregido, con dos casos de prueba nuevos
 - **2026-12-26** · (fuera de aquí) Instalada completa en las carpetas de AI Engineering, Data Scientist y Data Engineering, como piloto y sin publicar.
 - **2026-12-26** · (fuera de aquí) El freno distingue conversaciones: cada una responde solo por lo que cambió.
