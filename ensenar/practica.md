@@ -38,3 +38,7 @@ Cuando el alumno falla en algo viejo, averigua cuál de estas es antes de repeti
 - **El contexto es nuevo.** Lo sabía allá y no lo reconoce acá. Falta el puente: en qué se parece esto a aquello.
 
 Prueba lo más barato primero.
+
+**Fallar varias veces en lo mismo ya es un dato.** Un resumen con las respuestas correctas no lo repara: las lee y sigue. Señala qué parte conviene mirar otra vez, resuelve uno frente a él y dale otro equivalente **con datos nuevos**, sin cerrarle el paso. Quien acertó no necesita verlo. Y el portal no dice que domina algo quien solo llegó al final (`<CazaElError>` acepta ese repaso adentro).
+
+**La ayuda junto a la duda** devuelve una cosa: una cuenta, un significado, de dónde salió un número. Se abre con el dedo o el teclado, su título es la pregunta que él se haría y no borra lo que llevaba. No va ahí nada que el camino necesite, ni la solución de lo que está por responder. Si todas las pantallas la traen, ya nadie la ve.

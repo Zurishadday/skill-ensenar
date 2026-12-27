@@ -10,11 +10,11 @@ El verbo del objetivo es una hipótesis: compruébalo contra el temario y contra
 
 ## El renglón que no podría escribir solo
 
-En casi todo desarrollo hay un renglón donde se decide algo, y los demás son trámite. Encuéntralo: elegir el denominador, completar el cuadrado, pasar de «me salió tres veces» a «siempre». Ahí va el tiempo. El trámite se recorre rápido.
+En casi todo desarrollo hay un renglón donde se decide algo, y los demás son trámite. Encuéntralo: elegir el denominador, completar el cuadrado, pasar de «me salió tres veces» a «siempre». Ahí va el tiempo. El trámite se recorre rápido. El que más se salta es el paso del ejemplo al caso general: «con n datos pasa igual» necesita decir qué hace que pase igual.
 
 Antes de ese renglón, el alumno sabe qué pregunta permite contestar. En él, qué se mantiene fijo, qué varía y qué permite concluir. «Es fácil ver que» suele estar parado justo encima.
 
-Un caso. Una curva tiene la misma altura en dos puntos. ¿Su punto más bajo está a la mitad? Parece obvio, y no lo es: podría bajar pegada a uno de los lados. Si la curva es una parábola, sí, y la razón es que se puede escribir como un cuadrado más una constante, y un cuadrado vale lo mismo a la izquierda que a la derecha. Quien se salta esa frase deja al alumno creyendo que vale para cualquier curva.
+Un caso: el punto más bajo de x² − 6x. «Se escribe como (x − 3)² − 9; ábrelo y verás que es igual» es correcto y no enseña a encontrarlo. ¿Por qué 3? Porque al abrir (x − a)² aparece −2ax, y lo que tienes es −6x. ¿Por qué −9? Porque ese cuadrado trae un 9 que no estaba. **Comprobar no es descubrir:** si ese renglón todavía no estuviera escrito, ¿el alumno sabría qué poner? A veces la mejor respuesta es otro camino, que salga de algo que él ya midió.
 
 ## Lo que no se afloja
 
@@ -24,9 +24,13 @@ Un caso. Una curva tiene la misma altura en dos puntos. ¿Su punto más bajo est
 
 **Qué tipo de afirmación es.** Una definición, una igualdad que vale siempre, una aproximación, algo que se observó en unos datos y una **decisión** de quien diseñó el método se ven iguales en el papel. En el descenso de gradiente, hacia dónde bajar se demuestra; con qué tasa, se elige. Se dice cuál es cuál.
 
+**Lo que se observó, lo que se sospecha y lo que se sabe.** Tres mediciones que suben de cinco en cinco son una pista. «Seguirá así» es una conjetura. La razón que la vuelve general dice qué no dependió del caso: en esa cuenta nunca entró el valor de `w`. El alumno tiene que poder distinguir en cuál de las tres va.
+
 **Los supuestos, donde se usan y con el caso que los rompe.** La probabilidad de dos cosas juntas es el producto, *si son independientes*. Dos volados: 0.5 × 0.5 = 0.25, bien. Dos ases seguidos de una baraja de 52: a ciegas, (4/52)² ≈ 0.59 %. Pero al salir el primero queda un as menos y una carta menos: 4/52 × 3/51 ≈ 0.45 %. La fórmula no estaba mal; el supuesto no se cumplía.
 
-**Los bordes.** Cero datos, uno solo, todos iguales, un denominador que puede ser cero.
+**Para qué se hace una operación, no solo cuándo se puede.** Se normaliza un vector cuando la pregunta es hacia dónde apunta y la magnitud estorba. Que dos vectores tengan largos distintos no lo decide: a veces el largo es justo lo que importa.
+
+**Los bordes.** Cero datos, uno solo, todos iguales, un denominador que puede ser cero (el coseno no existe para un vector de puros ceros).
 
 ## El puente
 

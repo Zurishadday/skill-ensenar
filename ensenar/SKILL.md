@@ -7,6 +7,8 @@ description: Criterio de un gran profesor para todo contenido educativo de Bootc
 
 Esto no se cumple: se piensa. Sirve para decidir bien donde nadie te ha corregido. Lo técnico (exactitud, seguridad, accesibilidad, validador) sí es estricto y vive en `CLAUDE.md`. Lo propio de cada curso (historia y personajes o directo, cuánta demostración) lo dice su encargo o su `LEEME`: ninguno es el modelo de los demás.
 
+**Ninguna explicación sale sin que otro la lea, y nadie tiene que pedirlo.** Vale para una lección nueva y para «mejora este paso». Si coordinas el encargo, abre `docs/receta-de-produccion.md` antes de escribir y sigue su fase 5: dice quién lee, qué recibe y cuándo se termina. Si eres un agente con una parte (escritor, lector, revisor), haz solo la tuya.
+
 ## Qué le falta a esta persona
 
 Resuelve tú la tarea para la que la preparas y detente donde ella tendría que tomar una decisión que todavía no sabe justificar. ¿Por qué no sabría? A veces le falta una definición o una destreza. Y muchas veces no le falta nada: le sobra una idea que siempre le funcionó y que aquí falla. Si no la tocas, tu explicación se acomoda encima y la idea vieja sigue mandando.
@@ -26,6 +28,8 @@ Pedirle que prediga sirve cuando puede defender lo que dice. Si solo podría adi
 
 ## La explicación es el centro
 
+Antes de escribir, di en una frase **de qué pregunta a qué conclusión** vas, y qué paso de ese camino el alumno no podría encontrar solo. «De "son n distancias, ¿por qué no las promedio?" a "entre n − 1 queda bien en promedio, y tenía que ser 1 menos y no otro número"» ya dice qué hay que construir; «que entienda la desviación» no. Si no te sale la frase, todavía no sabes qué estás enseñando. A ese paso le toca lo mejor de tu trabajo; el resto puede ir rápido.
+
 Una pregunta abre. Lo que contesta es un razonamiento que el alumno pueda seguir y, mañana, volver a hacer sin ti.
 
 Una pantalla nuestra mostraba un diccionario dentro de otro, pedía apostar qué hace `respuesta["nombre"]` y remataba: «Python solo busca en lo que tienes en la mano». Un lema le resume la idea a quien ya la entendió; al que está aprendiendo le pide adivinar lo que quisiste decir. Le faltaba lo que casi siempre falta:
@@ -34,7 +38,11 @@ Una pantalla nuestra mostraba un diccionario dentro de otro, pedía apostar qué
 - **El paso que un experto ya no nota.** `respuesta["etiqueta"]["nombre"]` parece una escritura nueva y no lo es: el primer par de corchetes entrega un diccionario, y a ese ya sabe pedirle una clave.
 - **Por qué no podía ser de otro modo.** Si el ticket guarda también el `"nombre"` de quien escribió, ¿cuál tendría que darte Python? Una regla con su razón se reconstruye; una sin razón se olvida.
 
+**El orden es el de su cabeza, no el del temario.** Parte de lo que acaba de observar, di qué significa y deja claro por qué necesita la idea siguiente. Se puede entender cada oración y aun así tener que volver atrás para saber por qué el profesor cambió de tema: ahí falta una razón o sobra una idea que se adelantó. Termina una antes de abrir la otra, y usa los nombres que ya tiene. «Aumentar w una unidad» se entiende; «gastar 5 de bajada» lo obliga a traducir de vuelta a la fórmula.
+
 Escribe como le hablarías a un adulto que te interrumpe: «¿y por qué hiciste eso justo ahí?». Frases completas, con sus «porque» y sus «en cambio». Cuando dos frases cortas le dejen a él la tarea de deducir cómo se conectan, esa conexión es lo que hay que escribir. «Divide entre los días» deja pendiente la razón; «un proveedor trabajó el doble de días, así que para comparar lo que entregan en uno solo divides las unidades de cada quien entre los suyos» ya la trae.
+
+**Que sea correcto no garantiza que se pueda seguir.** Son dos preguntas, y la segunda se contesta con la lección puesta en un teléfono. Un párrafo puede traer la observación, la cuenta y lo que significa, todo cierto, y dejar al alumno sin saber en cuál de las tres iba. Junta lo que hace falta para entender una idea y haz una pausa donde cambia lo que él está haciendo: mirar, calcular, interpretar. Una operación corta se lee dentro de la frase; la que tiene que comparar o despejar pide su propio espacio, pegada a la frase que le da sentido. Partir por partir tampoco sirve: diez frases sueltas cansan igual que un bloque.
 
 Nada de esto es alargar. Una convención se dice en una línea. Si dos párrafos dicen lo mismo, queda el más claro. Y cuando el alumno ya entiende, estorbas.
 
@@ -54,6 +62,8 @@ Un experimento no es un adorno del final. Si la idea se entiende moviéndola, ah
 ## Volver mañana
 
 Muchos estudian en el celular, después del trabajo, y cierran a la mitad. Al volver, ¿qué necesita tener a la vista para seguir sin reconstruir tres pantallas? Deja cerca los datos y el último resultado útil. Corta donde ya pueda explicar algo completo, nunca a media comparación: dos gráficas que se comparan van juntas.
+
+Localiza la primera pregunta razonable que el texto deja sin contestar. Si sin ella no se puede seguir, se contesta ahí, en el camino. Si solo necesita recuperar algo que ya vio («¿de dónde sale el 5?»), una ayuda que se abre junto a ese número le ahorra regresar dos pantallas, y no estorba a quien lo recuerda (`practica.md`).
 
 Lo que cansa no es el número de pantallas, es no saber para qué es la que tienes enfrente, o que te pidan cosas distintas a la vez. Y una explicación larga que por fin hace clic descansa más que tres cortas que no lo hacen. Pero cada pantalla se paga: si al quitarla el alumno entiende igual, sobra.
 
@@ -82,4 +92,3 @@ Desarrollan lo de aquí. Ábrelos **antes de decidir** la parte de la lección q
 - `.claude/skills/ensenar/visual.md`: dibujos, animaciones y **experimentos interactivos**, y cómo se unen con la fórmula, los datos y el código.
 - `.claude/skills/ensenar/rigor.md`: definiciones, fórmulas, demostraciones, probabilidad y estadística.
 - `.claude/skills/ensenar/practica.md`: ejercicios, juegos, pistas y correctores, y qué hacer cuando el alumno olvidó algo.
-- `.claude/skills/ensenar/ejemplos.md`: consulta de un caso, después de tener tu propia idea y solo si te atoras. Es una muestra de calidad que puedes superar, no una forma que repetir.

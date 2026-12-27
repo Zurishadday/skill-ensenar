@@ -38,6 +38,12 @@ Y nada, cuando una frase lo dice.
 
 En celular, el control y lo que cambia se ven a la vez, sin subir y bajar. Funciona con teclado, dice su estado en texto (no solo con la gráfica), se puede reiniciar y respeta a quien pidió menos movimiento. Si dos curvas se confunden en una pantalla chica, se amplía la zona o se escribe la diferencia. Un cambio de escala se avisa: si el eje se acomoda solo, el alumno cree que nada se movió.
 
+## La pantalla completa, tres veces
+
+Mírala **al llegar, al usarla y al terminar**, a lo ancho de un celular. Al llegar, el texto, el valor con el que abre el control, la gráfica, la tabla y el código cuentan el mismo caso. Al usarla, se ve qué cambió sin perder la instrucción. Al terminar, lo que aparece explica lo que él acaba de ver, y reiniciar regresa al caso del que habla el texto. La pregunta queda junto a los datos que necesita: si hay que deslizar para contestarla, se mueve una de las dos.
+
+El espacio, un subtítulo, una tabla o una cuenta aparte sirven para que se distinga qué mirar ahora. Si ya se distingue, sobran.
+
 ## Cómo se dibuja
 
 Primero lo conocido (su tabla, su renglón) y encima lo nuevo. La etiqueta va pegada a lo que nombra. Lo que no interviene en esta decisión se atenúa. Un concepto, un color en el texto, el dibujo y el código (`src/components/colores-concepto.ts`: azul, morado y naranja, con `<Termino>`); verde y rojo son solo acierto y error, y el color nunca va solo.
@@ -64,6 +70,7 @@ Ya decidido qué necesita ver o mover, busca antes de crear (`docs/componentes.m
 | qué se mueve cuando cambia una causa | `<CausaEfecto>`, con cifras medidas |
 | qué pasa al mover un valor poco a poco | `<PerillaConDibujo>`, `<RayaDelUmbral>`, `<PerillaDeMetricas>` |
 | qué va a salir (y cree saberlo) | `<PredicePrimero>`, `<SubeOBaja>` |
+| de dónde salió un número que ya vio | `<ParaProfundizar ayuda titulo="¿De dónde sale el 5?">`, junto al número |
 | qué hace este código al correr | `<CodigoPython>`, `<ConsultaSQL>` |
 
 Si ninguna contesta la pregunta, no recortes la idea para que quepa: **diseña la pieza que falta.** Descríbela para que alguien la programe sin preguntarte: qué descubre el alumno, qué mueve y con qué rango, qué cambia, qué queda fijo, cómo se ve al abrir, cómo compara, qué texto exacto lee en cada estado y con qué números se comprueba. Una pieza nueva se registra en `componentes-mdx.ts` (y en `COMPONENTES_INTERACTIVOS` si cuenta como práctica) y en `docs/componentes.md`.

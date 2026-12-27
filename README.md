@@ -8,17 +8,16 @@ Criterio pedagógico para que Claude Code escriba y revise lecciones de [Bootcam
 
 | Archivo | Palabras | Cuándo lo lee el agente |
 |---|---|---|
-| [`ensenar/SKILL.md`](ensenar/SKILL.md) | 1,400 | Siempre que escribe o revisa una lección |
+| [`ensenar/SKILL.md`](ensenar/SKILL.md) | 1,440 | Siempre que escribe o revisa una lección |
 | [`ensenar/visual.md`](ensenar/visual.md) | 1,150 | Dibujos, animaciones y experimentos interactivos |
-| [`ensenar/rigor.md`](ensenar/rigor.md) | 830 | Definiciones, fórmulas, demostraciones, estadística |
+| [`ensenar/rigor.md`](ensenar/rigor.md) | 860 | Definiciones, fórmulas, demostraciones, estadística |
 | [`ensenar/practica.md`](ensenar/practica.md) | 660 | Ejercicios, juegos, pistas y correctores, o cuando el alumno olvidó algo |
-| [`ensenar/ejemplos.md`](ensenar/ejemplos.md) | 3,040 | Consulta de un caso, solo si se atora |
 
 En el proyecto viven en `.claude/skills/ensenar/`. Esta copia es igual, salvo que el nombre del dueño se cambió por «el dueño del curso».
 
 ## Cómo se usa
 
-1. Un **escritor** (un agente de Claude) recibe un encargo de una página: quién es el alumno, qué sabe ya, qué hará después con esto, qué debe poder hacer y qué falló antes. Lleva `SKILL.md` cargada, y sus instrucciones le piden abrir los otros archivos **antes de decidir** la lección.
+1. Un **escritor** (un agente de Claude) recibe un encargo de una página: quién es el alumno, qué sabe ya, qué hará después con esto, qué debe poder hacer, **de qué pregunta a qué conclusión tiene que llegar** y qué falló antes. Lleva `SKILL.md` cargada, y sus instrucciones le piden abrir los otros archivos **antes de decidir** la lección.
 2. Si hace falta una pieza interactiva que no existe, el escritor la describe (qué descubre el alumno, qué mueve, qué cambia, qué queda fijo, qué lee en cada estado, con qué números se comprueba) y otro agente la programa.
 3. La sesión principal corre las celdas, las cuentas y las pruebas de pantalla.
 4. Un **lector** independiente recibe solo las capturas que ve el alumno y, al terminar, un problema nuevo. No conoce la skill, el encargo ni las respuestas.
@@ -60,7 +59,7 @@ Dos cosas que no venían en la auditoría:
 
 **Descenso de gradiente** (12 pantallas). El alumno mueve el coeficiente antes de ver una fórmula, dibuja la curva con sus propios puntos y encuentra que 2 y 10 dan el mismo error. Ese empate es después la demostración: el mejor paso está a la mitad. Una lupa le enseña el límite. Luego suelta dos bolitas, busca una tasa que llegue de un salto y otra que nunca mejore, y corre en Python la que eligió. Al final arregla un programa que empeora aunque su tasa esté bien.
 
-**El valor p** (11 pantallas), en un curso con personajes y para alumnos sin matemáticas. No está en `ejemplos.md`. El alumno vuelve a sortear los grupos con sus manos y ve cuántas veces «gana» uno sin que haya ningún cambio. El nombre «valor p» llega después de haberlo calculado.
+**El valor p** (11 pantallas), en un curso con personajes y para alumnos sin matemáticas. El alumno vuelve a sortear los grupos con sus manos y ve cuántas veces «gana» uno sin que haya ningún cambio. El nombre «valor p» llega después de haberlo calculado.
 
 ## Qué sabemos y qué no
 
@@ -84,7 +83,11 @@ Dos cosas que no venían en la auditoría:
 2. **La duración.** La skill explica qué cansa, y aun así las dos lecciones quedaron largas.
 3. **La carga de símbolos.** El escritor leyó `rigor.md` y puso siete símbolos seguidos en una pantalla. O la skill no lo dice bastante claro, o no hay forma de decirlo sin volverlo una cuota.
 4. **Hay pocos ejemplos fuera de Python y datos.** Quien escriba inglés quizá la sienta ajena.
-5. **`ejemplos.md` es el archivo más largo y el menos usado.** Ninguno de los dos escritores de esta versión lo abrió.
+5. **La práctica.** En la última comparación (tres lecciones con la versión anterior y tres con esta, mismo tema, dos evaluadores de IA a ciegas), esta versión salió más clara, y con algo menos de práctica propia del alumno. Se corrigió en las instrucciones del escritor y no se ha vuelto a medir.
+
+**Lo que salió:** `ejemplos.md` (3,040 palabras). Era el archivo más largo y ningún escritor lo abrió.
+
+**Una advertencia si la usas en Claude Code:** en nuestras pruebas, una sesión abierta siguió usando la versión con la que empezó. Después de cambiar la skill o un agente, abre una sesión nueva.
 
 ## Qué te pedimos
 
