@@ -3,6 +3,7 @@
 Lo más nuevo va arriba. Cada renglón se agrega al subir el cambio. Lo que dice «(fuera de aquí)» vive en el proyecto y no en este repositorio.
 
 <!-- nuevo -->
+- **2026-12-26** · (fuera de aquí) Instalada completa en las carpetas de AI Engineering, Data Scientist y Data Engineering, como piloto y sin publicar.
 - **2026-12-26** · (fuera de aquí) El freno distingue conversaciones: cada una responde solo por lo que cambió.
 - **2026-12-26** · (fuera de aquí) El corrector de SQL ya compara las filas y no solo cuántas son; prueba la consulta con otros datos.
 - **2026-12-26** · Se agrega esta bitácora: cada cambio se sube y se anota en el momento.
