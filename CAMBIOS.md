@@ -3,6 +3,7 @@
 Lo más nuevo va arriba. Cada renglón se agrega al subir el cambio. Lo que dice «(fuera de aquí)» vive en el proyecto y no en este repositorio.
 
 <!-- nuevo -->
+- **2026-12-27** · (fuera de aquí) el libro de lecturas guarda más, y no borra las que siguen valiendo
 - **2026-12-27** · (fuera de aquí) instalada en main e Inglés; el instalador quita las carpetas que deja vacías
 - **2026-12-27** · (fuera de aquí) el texto del lector ya no delata la opción correcta por su repaso
 - **2026-12-27** · (fuera de aquí) el texto que recibe el lector ya no trae respuestas ni frases recortadas
