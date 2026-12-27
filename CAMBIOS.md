@@ -3,6 +3,7 @@
 Lo más nuevo va arriba. Cada renglón se agrega al subir el cambio. Lo que dice «(fuera de aquí)» vive en el proyecto y no en este repositorio.
 
 <!-- nuevo -->
+- **2026-12-26** · (fuera de aquí) El corrector de SQL ya compara las filas y no solo cuántas son; prueba la consulta con otros datos.
 - **2026-12-26** · Se agrega esta bitácora: cada cambio se sube y se anota en el momento.
 - **2026-12-26** · README: qué se probó de la versión 5 y qué no. Cuatro conversaciones nuevas cargaron la skill solas; no se comprobó que sepa dejar igual un paso que ya está bien.
 - **2026-12-26** · (fuera de aquí) El flujo que revisa módulos completos ahora también comprueba las respuestas del texto final.
