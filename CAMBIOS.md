@@ -3,6 +3,7 @@
 Lo más nuevo va arriba. Cada renglón se agrega al subir el cambio. Lo que dice «(fuera de aquí)» vive en el proyecto y no en este repositorio.
 
 <!-- nuevo -->
+- **2026-12-27** · (fuera de aquí) Antes de producir se buscaron órdenes contrarias a la skill en tres cursos: instrucciones generales viejas, cuotas en los documentos de diseño y catálogos, y notas que recortaban la segunda lectura. Corregidas. El instalador lleva también las instrucciones generales y ya no toca lecciones
 - **2026-12-27** · (fuera de aquí) Cierre del piloto de la versión 5: comprobada en AI Engineering, Data Scientist y Data Engineering con cuatro pedidos reales. Un cambio después de leer, uno solo de respuesta y un lector ausente quedan sin aprobar, como deben. Los textos de la skill no cambiaron
 - **2026-12-27** · (fuera de aquí) Instalado en AI Engineering, Data Scientist y Data Engineering (sin publicar). Cuatro pedidos en conversaciones nuevas usaron la skill solos. Corregidos: columnas que el corrector SQL exigía sin pedirlas, coma decimal, «Paso hecho, con algo por repasar» y cinco pruebas viejas
 - **2026-12-26** · (fuera de aquí) El freno por conversación fallaba en un caso real: una conversación de varios días cargaba con el cambio que otra hizo hoy. Corregido, con dos casos de prueba nuevos
