@@ -67,6 +67,8 @@ Localiza la primera pregunta razonable que el texto deja sin contestar. Si sin e
 
 Lo que cansa no es el número de pantallas, es no saber para qué es la que tienes enfrente, o que te pidan cosas distintas a la vez. Y una explicación larga que por fin hace clic descansa más que tres cortas que no lo hacen. Pero cada pantalla se paga: si al quitarla el alumno entiende igual, sobra.
 
+Cuando una lección persigue varias conclusiones y cada una pide su propio trabajo, son varias lecciones. Pártela donde el alumno ya pueda usar la primera aunque nunca abra la segunda. Una demostración o una comparación no se parte solo porque sea larga.
+
 ## Los buenos consejos también fallan
 
 «Una idea a la vez» protege de la sobrecarga y falla en una comparación, donde las dos ideas solo enseñan juntas. «Lo que ninguna práctica pide, se quita» protege de la paja y falla con el porqué de un método, que nadie evalúa y sostiene lo demás. «No repitas la forma» protege del molde y falla con las etiquetas y los controles que el alumno ya aprendió. Cuando seguir un consejo dañe eso mismo que cuida, sigue lo que cuida.
