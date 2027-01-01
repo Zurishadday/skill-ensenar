@@ -27,7 +27,7 @@ En el proyecto viven en `.claude/skills/ensenar/`. Esta copia es igual, salvo qu
 4. Un **lector** independiente recibe solo las capturas que ve el alumno y, al terminar, un problema nuevo. No conoce la skill, el encargo ni las respuestas.
 5. El escritor corrige con lo que encontró el lector.
 
-**Lo que no vive en la skill, a propósito.** Lo estricto (exactitud, seguridad, accesibilidad, nada se usa sin haberse enseñado, 220 palabras de prosa por pantalla como máximo) está en las reglas del proyecto y en un validador automático. Lo propio de cada curso (con personajes o directo, cuánta demostración) está en el encargo.
+**Lo que no vive en la skill, a propósito.** Lo estricto (exactitud, seguridad, accesibilidad, nada se usa sin haberse enseñado) está en las reglas del proyecto y en un validador automático. Lo propio de cada curso (con personajes o directo, cuánta demostración) está en el encargo.
 
 ## Cómo llegó hasta aquí
 

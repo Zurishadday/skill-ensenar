@@ -20,7 +20,7 @@ Una pista apunta a la causa, no a la respuesta: «¿la tabla que agrupas todaví
 
 ## Cuánta ayuda
 
-Se retira de a poco (mirar uno resuelto, cambiarle algo, completar un hueco, escribirlo entero), sin escalera fija: quien ya puede, salta. Lo que sí se cuida es el primer encuentro de **dos cosas conocidas que se combinan**: saber cada una no prepara para juntarlas. La unión se muestra una vez y después se pide.
+Dónde va cada práctica lo dice «La lección completa y sus partes», en `SKILL.md`: con ayuda dentro de cada parte y sin ella en el último reto. La forma de esa ayuda se elige según lo que se practica: cambiarle algo a uno resuelto, completar un hueco, escribirlo con una pista. Quien ya puede, no está obligado a usarla. Cuida el primer encuentro de **dos cosas conocidas que se combinan**: saber cada una no prepara para juntarlas. La unión se muestra una vez, en la explicación, y después se pide.
 
 ## Un juego
 

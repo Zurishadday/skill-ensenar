@@ -3,6 +3,7 @@
 Lo más nuevo va arriba. Cada renglón se agrega al subir el cambio. Lo que dice «(fuera de aquí)» vive en el proyecto y no en este repositorio.
 
 <!-- nuevo -->
+- **2026-12-31** · la lección completa y sus partes: reto, partes (duda, razón, uso, entrega) y otro reto ya solo; cuántos visuales y dónde van, con fórmula; sin topes de palabras ni de pantallas; en cuanto tiene la razón, el alumno decide algo antes de otra explicación
 - **2026-12-27** · (fuera de aquí) el libro de lecturas guarda más, y no borra las que siguen valiendo
 - **2026-12-27** · (fuera de aquí) instalada en main e Inglés; el instalador quita las carpetas que deja vacías
 - **2026-12-27** · (fuera de aquí) el texto del lector ya no delata la opción correcta por su repaso
